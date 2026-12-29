@@ -1,6 +1,6 @@
 ## welcome to my github 
 
-> network engineer moving into cybersecurity.
-> i learn the offensive side to build better detection and hardening.
+> cybersecurity engineer interested in red teaming and research.
+> i love to learn and discuss about cybersecurity.
 
 this profile collects my security labs & projects.
